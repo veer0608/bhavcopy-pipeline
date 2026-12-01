@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T00:11:13+00:00",
+ "generated_at": "2026-12-01T07:10:12+00:00",
  "checks": {
   "total": 33,
   "pass": 30,
@@ -10,7 +10,7 @@
    {
     "name": "assert_exchanges_agree_on_close",
     "status": "warn",
-    "failures": 172
+    "failures": 180
    },
    {
     "name": "assert_no_unexplained_cliffs",
@@ -179,22 +179,23 @@
   "2026-10-02",
   "2026-10-20",
   "2026-11-10",
-  "2026-11-24"
+  "2026-11-24",
+  "2026-12-01"
  ],
  "coverage": [
   {
    "exchange": "BSE",
    "first_date": "2026-07-01",
-   "last_date": "2026-11-27",
-   "days": 103,
-   "rows": 518075
+   "last_date": "2026-11-30",
+   "days": 104,
+   "rows": 523329
   },
   {
    "exchange": "NSE",
    "first_date": "2026-07-01",
-   "last_date": "2026-11-27",
-   "days": 103,
-   "rows": 371702
+   "last_date": "2026-11-30",
+   "days": 104,
+   "rows": 375492
   }
  ],
  "files": [
@@ -1227,6 +1228,16 @@
    "exchange": "NSE",
    "trade_date": "2026-11-27",
    "rows": 3756
+  },
+  {
+   "exchange": "BSE",
+   "trade_date": "2026-11-30",
+   "rows": 5254
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "rows": 3790
   }
  ],
  "breadth": [
@@ -3289,6 +3300,26 @@
    "unchanged": 51,
    "turnover_crore": 114587.11,
    "median_pct_change": 0.2033
+  },
+  {
+   "exchange": "BSE",
+   "trade_date": "2026-11-30",
+   "securities_traded": 4273,
+   "advancers": 2194,
+   "decliners": 1870,
+   "unchanged": 208,
+   "turnover_crore": 9724.23,
+   "median_pct_change": 0.1033
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "securities_traded": 3008,
+   "advancers": 1699,
+   "decliners": 1255,
+   "unchanged": 54,
+   "turnover_crore": 192517.78,
+   "median_pct_change": 0.2948
   }
  ],
  "reconciliation": [
@@ -4012,448 +4043,455 @@
    "median_bps": 7.8,
    "p99_bps": 103.23,
    "over_200bps": 1
+  },
+  {
+   "trade_date": "2026-11-30",
+   "pairs": 753,
+   "median_bps": 10.13,
+   "p99_bps": 201.31,
+   "over_200bps": 8
   }
  ],
  "movers": [
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "gainer",
    "rank": 1,
-   "symbol": "WAAREERTL",
-   "security_name": "WAAREE RENEWABLE TECHNOLOGIES",
-   "close_price": 825.4,
-   "pct_change": 19.9971,
-   "turnover_crore": 135.78
+   "symbol": "DELTACORP",
+   "security_name": "DELTA CORP LTD.",
+   "close_price": 85.66,
+   "pct_change": 19.9888,
+   "turnover_crore": 21.31
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "gainer",
    "rank": 2,
-   "symbol": "SOLARWORLD",
-   "security_name": "Solarworld Energy Solutions Li",
-   "close_price": 121.55,
-   "pct_change": 19.9901,
-   "turnover_crore": 5.31
+   "symbol": "KITEX",
+   "security_name": "KITEX GARMENTS LTD.",
+   "close_price": 153.45,
+   "pct_change": 19.9765,
+   "turnover_crore": 16.88
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "gainer",
    "rank": 3,
-   "symbol": "KESARPE",
-   "security_name": "KESAR PETROPRODUCTS LTD.",
-   "close_price": 17.85,
-   "pct_change": 19.9597,
-   "turnover_crore": 11.99
+   "symbol": "INDOBORAX",
+   "security_name": "INDO BORAX & CHEMICALS LTD.",
+   "close_price": 400.35,
+   "pct_change": 19.8653,
+   "turnover_crore": 4.28
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "gainer",
    "rank": 4,
-   "symbol": "UNITECH",
-   "security_name": "UNITECH LTD.",
-   "close_price": 4.85,
-   "pct_change": 19.7531,
-   "turnover_crore": 8.49
+   "symbol": "GOYALALUM",
+   "security_name": "GOYAL ALUMINIUMS LIMITED",
+   "close_price": 8.37,
+   "pct_change": 19.2308,
+   "turnover_crore": 2.91
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "gainer",
    "rank": 5,
-   "symbol": "MAFATIND",
-   "security_name": "MAFATLAL INDUSTRIES LTD.",
-   "close_price": 117.95,
-   "pct_change": 15.6373,
-   "turnover_crore": 1.2
+   "symbol": "KELLTONTEC",
+   "security_name": "KELLTON TECH SOLUTIONS LTD.",
+   "close_price": 12.88,
+   "pct_change": 14.6928,
+   "turnover_crore": 1.54
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "gainer",
    "rank": 6,
-   "symbol": "JLHL",
-   "security_name": "Jupiter Life Line Hospitals Li",
-   "close_price": 345.05,
-   "pct_change": 15.5753,
-   "turnover_crore": 9.23
+   "symbol": "PDSL",
+   "security_name": "PDS LIMITED",
+   "close_price": 478.1,
+   "pct_change": 13.698,
+   "turnover_crore": 14.88
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "gainer",
    "rank": 7,
-   "symbol": "BEML",
-   "security_name": "BEML LTD.",
-   "close_price": 2347.05,
-   "pct_change": 15.0684,
-   "turnover_crore": 127.45
+   "symbol": "OMAXAUTO",
+   "security_name": "OMAX AUTOS LTD.",
+   "close_price": 221.3,
+   "pct_change": 13.5454,
+   "turnover_crore": 3.0
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "gainer",
    "rank": 8,
-   "symbol": "GEOJITFSL",
-   "security_name": "Geojit Financial Services Limi",
-   "close_price": 79.14,
-   "pct_change": 14.1827,
-   "turnover_crore": 3.24
+   "symbol": "HIMATSEIDE",
+   "security_name": "HIMATSINGKA SEIDE LTD.",
+   "close_price": 63.86,
+   "pct_change": 13.3475,
+   "turnover_crore": 1.94
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "gainer",
    "rank": 9,
-   "symbol": "PRAJIND",
-   "security_name": "PRAJ INDUSTRIES LTD.",
-   "close_price": 255.6,
-   "pct_change": 13.5243,
-   "turnover_crore": 23.88
+   "symbol": "PILANIINVS",
+   "security_name": "Pilani Investment And Industri",
+   "close_price": 4386.05,
+   "pct_change": 12.9261,
+   "turnover_crore": 1.63
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "gainer",
    "rank": 10,
-   "symbol": "TALBROSENG",
-   "security_name": "TALBROS ENGINEERING LIMITED",
-   "close_price": 678.35,
-   "pct_change": 11.5249,
-   "turnover_crore": 1.74
+   "symbol": "FCL",
+   "security_name": "FINEOTEX CHEMICAL LTD.",
+   "close_price": 47.89,
+   "pct_change": 12.1808,
+   "turnover_crore": 14.59
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "loser",
    "rank": 1,
-   "symbol": "HMAAGRO",
-   "security_name": "HMA Agro Industries Limited",
-   "close_price": 41.53,
-   "pct_change": -9.9913,
-   "turnover_crore": 12.16
+   "symbol": "J&KBANK",
+   "security_name": "JAMMU & KASHMIR BANK LTD.",
+   "close_price": 155.75,
+   "pct_change": -6.4565,
+   "turnover_crore": 10.59
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "loser",
    "rank": 2,
-   "symbol": "JWL",
-   "security_name": "JUPITER WAGONS LIMITED",
-   "close_price": 224.6,
-   "pct_change": -5.907,
-   "turnover_crore": 27.18
-  },
-  {
-   "exchange": "BSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 3,
-   "symbol": "THOMASCOOK",
-   "security_name": "THOMAS COOK (INDIA) LTD.",
-   "close_price": 127.52,
-   "pct_change": -5.6037,
-   "turnover_crore": 5.49
-  },
-  {
-   "exchange": "BSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 4,
    "symbol": "CRYSTALCP",
    "security_name": "Crystal Crop Protection Limite",
-   "close_price": 263.55,
-   "pct_change": -5.1467,
-   "turnover_crore": 6.49
+   "close_price": 246.9,
+   "pct_change": -6.3176,
+   "turnover_crore": 3.3
   },
   {
    "exchange": "BSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 5,
-   "symbol": "AERPACE",
-   "security_name": "Aerpace Industries Limited",
-   "close_price": 80.32,
-   "pct_change": -4.9355,
-   "turnover_crore": 7.66
-  },
-  {
-   "exchange": "BSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 6,
-   "symbol": "MOREPENLAB",
-   "security_name": "MOREPEN LABORATORIES LTD.",
-   "close_price": 82.95,
-   "pct_change": -4.9284,
-   "turnover_crore": 7.4
-  },
-  {
-   "exchange": "BSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 7,
-   "symbol": "SPICEJET",
-   "security_name": "SPICEJET LTD.",
-   "close_price": 7.95,
-   "pct_change": -4.9043,
-   "turnover_crore": 9.4
-  },
-  {
-   "exchange": "BSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 8,
-   "symbol": "SPECTRUM",
-   "security_name": "Spectrum Electrical Industries",
-   "close_price": 3661.55,
-   "pct_change": -4.8936,
-   "turnover_crore": 1.21
-  },
-  {
-   "exchange": "BSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 9,
-   "symbol": "HYUNDAI",
-   "security_name": "HYUNDAI MOTOR INDIA LIMITED",
-   "close_price": 2008.6,
-   "pct_change": -4.8057,
-   "turnover_crore": 19.92
-  },
-  {
-   "exchange": "BSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 10,
-   "symbol": "SMT",
-   "security_name": "Sahajanand Medical Technologie",
-   "close_price": 527.0,
-   "pct_change": -4.2862,
-   "turnover_crore": 3.45
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "gainer",
-   "rank": 1,
-   "symbol": "SOLARWORLD",
-   "security_name": "SOLARWORLD ENERGY SOL LTD",
-   "close_price": 121.56,
-   "pct_change": 20.0,
-   "turnover_crore": 235.2
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "gainer",
-   "rank": 2,
-   "symbol": "WAAREERTL",
-   "security_name": "WAAREE RENEWABLE TECH LTD",
-   "close_price": 825.7,
-   "pct_change": 19.9971,
-   "turnover_crore": 1712.03
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "gainer",
-   "rank": 3,
-   "symbol": "HEGRAPHITE",
-   "security_name": "HEG LIMITED",
-   "close_price": 557.65,
-   "pct_change": 19.0924,
-   "turnover_crore": 57.43
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "gainer",
-   "rank": 4,
-   "symbol": "UNITECH",
-   "security_name": "UNITECH LTD",
-   "close_price": 4.8,
-   "pct_change": 18.8119,
-   "turnover_crore": 36.59
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "gainer",
-   "rank": 5,
-   "symbol": "BALKRISHNA",
-   "security_name": "BALKRISHNA PAPER MILLS L",
-   "close_price": 24.16,
-   "pct_change": 17.6814,
-   "turnover_crore": 2.96
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "gainer",
-   "rank": 6,
-   "symbol": "MAFATIND",
-   "security_name": "MAFATLAL INDUSTRIES LTD.",
-   "close_price": 118.83,
-   "pct_change": 16.7174,
-   "turnover_crore": 5.55
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "gainer",
-   "rank": 7,
-   "symbol": "JLHL",
-   "security_name": "JUPITER LIFE LINE HOSP L",
-   "close_price": 345.3,
-   "pct_change": 15.8725,
-   "turnover_crore": 227.19
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "gainer",
-   "rank": 8,
-   "symbol": "BEML",
-   "security_name": "BEML LIMITED",
-   "close_price": 2346.1,
-   "pct_change": 14.9936,
-   "turnover_crore": 2315.7
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "gainer",
-   "rank": 9,
-   "symbol": "PRAJIND",
-   "security_name": "PRAJ INDUSTRIES LTD",
-   "close_price": 255.64,
-   "pct_change": 13.4262,
-   "turnover_crore": 839.27
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "gainer",
-   "rank": 10,
-   "symbol": "GEOJITFSL",
-   "security_name": "GEOJIT FINANCIAL SER L",
-   "close_price": 78.27,
-   "pct_change": 13.287,
-   "turnover_crore": 343.81
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 1,
-   "symbol": "HMAAGRO",
-   "security_name": "HMA AGRO INDUSTRIES LTD",
-   "close_price": 41.52,
-   "pct_change": -9.9935,
-   "turnover_crore": 277.96
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 2,
-   "symbol": "RMC",
-   "security_name": "RMC SWITCHGEARS LIMITED",
-   "close_price": 200.55,
-   "pct_change": -7.1313,
-   "turnover_crore": 2.45
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
    "direction": "loser",
    "rank": 3,
-   "symbol": "ARMANFIN",
-   "security_name": "ARMAN FIN SERV LTD",
-   "close_price": 1557.2,
-   "pct_change": -6.1136,
-   "turnover_crore": 5.7
+   "symbol": "CEMPRO",
+   "security_name": "Cemindia Projects Limited",
+   "close_price": 1322.7,
+   "pct_change": -5.8476,
+   "turnover_crore": 3.38
   },
   {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
+   "exchange": "BSE",
+   "trade_date": "2026-11-30",
    "direction": "loser",
    "rank": 4,
+   "symbol": "SATIN",
+   "security_name": "SATIN CREDITCARE NETWORK LIMIT",
+   "close_price": 240.6,
+   "pct_change": -5.8133,
+   "turnover_crore": 1.17
+  },
+  {
+   "exchange": "BSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 5,
+   "symbol": "KARURVYSYA",
+   "security_name": "KARUR VYSYA BANK LTD.",
+   "close_price": 352.1,
+   "pct_change": -5.3113,
+   "turnover_crore": 12.56
+  },
+  {
+   "exchange": "BSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 6,
    "symbol": "JWL",
    "security_name": "JUPITER WAGONS LIMITED",
-   "close_price": 224.84,
-   "pct_change": -5.8025,
-   "turnover_crore": 580.8
+   "close_price": 212.85,
+   "pct_change": -5.2315,
+   "turnover_crore": 12.34
   },
   {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 5,
-   "symbol": "THOMASCOOK",
-   "security_name": "THOMAS COOK (INDIA) LTD",
-   "close_price": 127.51,
-   "pct_change": -5.2956,
-   "turnover_crore": 80.96
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
-   "direction": "loser",
-   "rank": 6,
-   "symbol": "CRYSTALCP",
-   "security_name": "CRYSTAL CROP PROTECTION L",
-   "close_price": 263.4,
-   "pct_change": -5.2006,
-   "turnover_crore": 54.36
-  },
-  {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
+   "exchange": "BSE",
+   "trade_date": "2026-11-30",
    "direction": "loser",
    "rank": 7,
-   "symbol": "SPECTRUM",
-   "security_name": "SPECTRUM ELECTRIC IND LTD",
-   "close_price": 3684.7,
-   "pct_change": -4.9992,
-   "turnover_crore": 6.95
+   "symbol": "JAGRAN",
+   "security_name": "JAGRAN PRAKASHAN LTD.",
+   "close_price": 64.93,
+   "pct_change": -5.0453,
+   "turnover_crore": 4.72
   },
   {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
+   "exchange": "BSE",
+   "trade_date": "2026-11-30",
    "direction": "loser",
    "rank": 8,
-   "symbol": "MOREPENLAB",
-   "security_name": "MOREPEN LAB. LTD",
-   "close_price": 82.72,
-   "pct_change": -4.9742,
-   "turnover_crore": 63.11
+   "symbol": "HEGRAPHITE",
+   "security_name": "HEG Limited",
+   "close_price": 523.45,
+   "pct_change": -5.0,
+   "turnover_crore": 3.27
   },
   {
-   "exchange": "NSE",
-   "trade_date": "2026-11-27",
+   "exchange": "BSE",
+   "trade_date": "2026-11-30",
    "direction": "loser",
    "rank": 9,
-   "symbol": "HYUNDAI",
-   "security_name": "HYUNDAI MOTOR INDIA LTD",
-   "close_price": 2006.0,
-   "pct_change": -4.6669,
-   "turnover_crore": 420.16
+   "symbol": "META",
+   "security_name": "STRING METAVERSE LIMITED",
+   "close_price": 9.4,
+   "pct_change": -4.9545,
+   "turnover_crore": 5.25
+  },
+  {
+   "exchange": "BSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 10,
+   "symbol": "ELITECON",
+   "security_name": "ELITECON INTERNATIONAL LIMITED",
+   "close_price": 3.89,
+   "pct_change": -4.89,
+   "turnover_crore": 4.2
   },
   {
    "exchange": "NSE",
-   "trade_date": "2026-11-27",
+   "trade_date": "2026-11-30",
+   "direction": "gainer",
+   "rank": 1,
+   "symbol": "GOYALALUM",
+   "security_name": "GOYAL ALUMINIUMS LIMITED",
+   "close_price": 8.28,
+   "pct_change": 20.0,
+   "turnover_crore": 8.54
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "gainer",
+   "rank": 2,
+   "symbol": "KITEX",
+   "security_name": "KITEX GARMENTS LTD",
+   "close_price": 153.58,
+   "pct_change": 19.9937,
+   "turnover_crore": 440.77
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "gainer",
+   "rank": 3,
+   "symbol": "DELTACORP",
+   "security_name": "DELTA CORP LIMITED",
+   "close_price": 85.6,
+   "pct_change": 19.9888,
+   "turnover_crore": 566.94
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "gainer",
+   "rank": 4,
+   "symbol": "INDOBORAX",
+   "security_name": "INDO BORAX & CHEMICAL LTD",
+   "close_price": 398.8,
+   "pct_change": 19.634,
+   "turnover_crore": 154.53
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "gainer",
+   "rank": 5,
+   "symbol": "OMINFRAL",
+   "security_name": "OM INFRA LIMITED",
+   "close_price": 77.38,
+   "pct_change": 19.432,
+   "turnover_crore": 6.9
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "gainer",
+   "rank": 6,
+   "symbol": "HALEOSLABS",
+   "security_name": "HALEOS LABS LIMITED",
+   "close_price": 1962.1,
+   "pct_change": 18.4128,
+   "turnover_crore": 4.1
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "gainer",
+   "rank": 7,
+   "symbol": "NAHARSPING",
+   "security_name": "NAHAR SPINNING MILLS LTD.",
+   "close_price": 281.15,
+   "pct_change": 14.9428,
+   "turnover_crore": 9.95
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "gainer",
+   "rank": 8,
+   "symbol": "KELLTONTEC",
+   "security_name": "KELLTON TECH SOL LTD",
+   "close_price": 12.89,
+   "pct_change": 14.5778,
+   "turnover_crore": 43.71
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "gainer",
+   "rank": 9,
+   "symbol": "PDSL",
+   "security_name": "PDS LIMITED",
+   "close_price": 478.0,
+   "pct_change": 13.8231,
+   "turnover_crore": 507.51
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "gainer",
+   "rank": 10,
+   "symbol": "OMAXAUTO",
+   "security_name": "OMAX AUTOS LTD",
+   "close_price": 221.16,
+   "pct_change": 13.5551,
+   "turnover_crore": 31.4
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 1,
+   "symbol": "INTENTECH",
+   "security_name": "INTENSE TECHNOLOGIES LTD",
+   "close_price": 59.2,
+   "pct_change": -14.6851,
+   "turnover_crore": 2.42
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 2,
+   "symbol": "BALKRISHNA",
+   "security_name": "BALKRISHNA PAPER MILLS L",
+   "close_price": 22.2,
+   "pct_change": -8.1126,
+   "turnover_crore": 1.05
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 3,
+   "symbol": "OAL",
+   "security_name": "ORIENTAL AROMATICS LTD",
+   "close_price": 450.55,
+   "pct_change": -7.6079,
+   "turnover_crore": 3.79
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 4,
+   "symbol": "SHREEPUSHK",
+   "security_name": "SHRE PUSH CHEM & FERT LTD",
+   "close_price": 476.15,
+   "pct_change": -7.2104,
+   "turnover_crore": 13.59
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 5,
+   "symbol": "DCAL",
+   "security_name": "DISHMAN CARBO AMCIS LTD",
+   "close_price": 104.55,
+   "pct_change": -6.4095,
+   "turnover_crore": 14.1
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 6,
+   "symbol": "J&KBANK",
+   "security_name": "J & K BANK LTD.",
+   "close_price": 155.77,
+   "pct_change": -6.3826,
+   "turnover_crore": 110.71
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 7,
+   "symbol": "CRYSTALCP",
+   "security_name": "CRYSTAL CROP PROTECTION L",
+   "close_price": 247.5,
+   "pct_change": -6.0364,
+   "turnover_crore": 33.85
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 8,
+   "symbol": "CEMPRO",
+   "security_name": "CEMINDIA PROJECTS LIMITED",
+   "close_price": 1321.3,
+   "pct_change": -5.9974,
+   "turnover_crore": 64.67
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
+   "direction": "loser",
+   "rank": 9,
+   "symbol": "SATIN",
+   "security_name": "SATIN CREDIT NET LTD",
+   "close_price": 241.09,
+   "pct_change": -5.7211,
+   "turnover_crore": 33.47
+  },
+  {
+   "exchange": "NSE",
+   "trade_date": "2026-11-30",
    "direction": "loser",
    "rank": 10,
-   "symbol": "KOPRAN",
-   "security_name": "KOPRAN LTD",
-   "close_price": 268.16,
-   "pct_change": -4.6237,
-   "turnover_crore": 19.5
+   "symbol": "NAM-INDIA",
+   "security_name": "NIPPON L I A M LTD",
+   "close_price": 990.15,
+   "pct_change": -5.4298,
+   "turnover_crore": 281.81
   }
  ]
 }
